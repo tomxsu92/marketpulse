@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T18:04:57.583638",
+  "timestamp": "2026-12-08T17:30:44.750939",
   "tools": [
     {
       "tool": "Notion",
@@ -11,7 +11,7 @@
         "OneNote",
         "Roam Research"
       ],
-      "timestamp": "2026-12-07T18:04:57.700797",
+      "timestamp": "2026-12-08T17:30:44.912277",
       "pricing_tiers": [
         {
           "name": "Free",
@@ -39,7 +39,7 @@
           ]
         }
       ],
-      "last_updated": "2026-12-07"
+      "last_updated": "2026-12-08"
     },
     {
       "tool": "Airtable",
@@ -51,7 +51,7 @@
         "Smartsheet",
         "Monday.com"
       ],
-      "timestamp": "2026-12-07T18:04:58.700965",
+      "timestamp": "2026-12-08T17:30:45.912434",
       "pricing_tiers": [
         {
           "name": "Free",
@@ -79,7 +79,7 @@
           ]
         }
       ],
-      "last_updated": "2026-12-07"
+      "last_updated": "2026-12-08"
     },
     {
       "tool": "Figma",
@@ -91,7 +91,7 @@
         "Adobe XD",
         "InVision"
       ],
-      "timestamp": "2026-12-07T18:04:59.701184",
+      "timestamp": "2026-12-08T17:30:46.912622",
       "pricing_tiers": [
         {
           "name": "Free",
@@ -119,7 +119,7 @@
           ]
         }
       ],
-      "last_updated": "2026-12-07"
+      "last_updated": "2026-12-08"
     },
     {
       "tool": "Linear",
@@ -131,7 +131,7 @@
         "Asana",
         "Trello"
       ],
-      "timestamp": "2026-12-07T18:05:00.701381",
+      "timestamp": "2026-12-08T17:30:47.912797",
       "pricing_tiers": [
         {
           "name": "Free",
@@ -159,7 +159,7 @@
           ]
         }
       ],
-      "last_updated": "2026-12-07"
+      "last_updated": "2026-12-08"
     },
     {
       "tool": "HubSpot",
@@ -171,7 +171,7 @@
         "Pipedrive",
         "Zoho CRM"
       ],
-      "timestamp": "2026-12-07T18:05:01.701554",
+      "timestamp": "2026-12-08T17:30:48.912973",
       "pricing_tiers": [
         {
           "name": "Free",
@@ -199,7 +199,7 @@
           ]
         }
       ],
-      "last_updated": "2026-12-07"
+      "last_updated": "2026-12-08"
     }
   ],
   "trends": {
